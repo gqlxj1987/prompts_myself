@@ -1,0 +1,4 @@
+- zod: Runtime schema validation with static type inference; ideal for config validation, API payload parsing, and shared contracts.
+- ts-pattern: Exhaustive pattern matching for TypeScript; useful for complex branching logic and state machines.
+- vitest: Fast unit testing with TS-first ergonomics; integrates well with Vite-based setups.
+- tsup: Zero-config TypeScript bundler for libraries; good defaults for ESM/CJS outputs and dts generation.
