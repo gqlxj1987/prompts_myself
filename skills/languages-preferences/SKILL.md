@@ -1,6 +1,6 @@
 ---
-name: dcjanus-preferences
-description: 记录 DCjanus 在不同语言中偏好的第三方库与使用场景，供 AI 在选型、引入依赖或替换库时优先参考。适用于 Python/Rust/Go 的库选择、技术方案对比、或需要遵循 DCjanus 个人偏好进行开发的场景。
+name: languages-preferences
+description: 记录在不同语言中偏好的第三方库与使用场景，供 AI 在选型、引入依赖或替换库时优先参考。适用于 Python/Rust/Go 的库选择、技术方案对比
 ---
 
 ## Usage
@@ -15,3 +15,4 @@ description: 记录 DCjanus 在不同语言中偏好的第三方库与使用场�
 - Python: `references/python.md`
 - Rust: `references/rust.md`
 - Go: `references/go.md`
+- TypeScript: `references/typescript.md`
